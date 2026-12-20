@@ -1,0 +1,12 @@
+.git
+backend/venv
+backend/.secrets
+frontend/node_modules
+frontend/dist
+database
+uploads
+reports
+__pycache__
+*.pyc
+.env
+.validation-*
